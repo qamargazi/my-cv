@@ -1,0 +1,1757 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="page_title">
+      Qamar Gazi — Computer Engineer & Systems Architect
+    </title>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & Cairo (for Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Material Symbols Outlined -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS (Swapped dynamically between LTR and RTL) -->
+    <link
+      id="bootstrap-css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="site-header fixed-top">
+      <nav class="navbar navbar-expand-xl py-3">
+        <div class="container">
+          <!-- Brand -->
+          <a
+            class="navbar-brand d-flex align-items-center gap-3 brand-group"
+            href="#home"
+          >
+            <img
+              src="https://lh3.googleusercontent.com/aida/ALJJyrDYEa1GG3CDkelRi-3jn_KQA2-2OBhju4bM3xWvOWi5Uw09cy160oF588zc6EXV9lQgbNIycc4HYIMQUBkK8BybkASGzVI8iRlSwiP-Ngqh3qks1-O3UY3dZtbz6yNpHF47ubTQlr6hKR6L9DJbg3rY7zMtsgcXG9dfhOgclgz78f3KuCfcrmHdyDKNz9gTEs_nWJgYIlYw-Qqg6IEx5ZN4G81rA28dAdt6ZLXJyHGh"
+              alt="Qamar Gazi Monogram Logo"
+              class="brand-logo"
+            />
+            <div class="d-flex flex-column">
+              <span class="brand-name" data-i18n="brand_name">Qamar Gazi</span>
+              <span class="brand-subtitle" data-i18n="brand_subtitle"
+                >Computer Engineer</span
+              >
+            </div>
+          </a>
+
+          <!-- Right Controls -->
+          <div class="d-flex align-items-center gap-2 gap-sm-3 order-xl-3">
+            <!-- Language Switcher -->
+            <button
+              id="lang-toggle"
+              class="btn lang-switcher-btn d-inline-flex align-items-center gap-1"
+              type="button"
+              aria-label="Switch Language"
+            >
+              <span class="material-symbols-outlined fs-6">language</span>
+              <span id="lang-label">AR</span>
+            </button>
+
+            <a
+              href="#contact"
+              class="btn btn-primary-custom d-none d-md-inline-flex align-items-center"
+              data-i18n="nav_cta"
+            >
+              Let's Connect
+            </a>
+            <div
+              class="profile-avatar d-none d-sm-flex align-items-center justify-content-center"
+            >
+              <span class="material-symbols-outlined">person</span>
+            </div>
+            <button
+              class="navbar-toggler border-0 shadow-none p-2"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mainNavbar"
+              aria-controls="mainNavbar"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="material-symbols-outlined fs-2 text-primary-dark"
+                >menu</span
+              >
+            </button>
+          </div>
+
+          <!-- Nav Links -->
+          <div
+            class="collapse navbar-collapse justify-content-center order-xl-2"
+            id="mainNavbar"
+          >
+            <ul class="navbar-nav gap-xl-4 py-3 py-xl-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="#home" data-i18n="nav_home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about" data-i18n="nav_about"
+                  >About Me</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#skills" data-i18n="nav_skills"
+                  >Skills</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="#experience"
+                  data-i18n="nav_experience"
+                  >Experience</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#education" data-i18n="nav_education"
+                  >Education</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#training" data-i18n="nav_training"
+                  >Training</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact" data-i18n="nav_contact"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+            <div class="d-md-none pt-3 border-top">
+              <a
+                href="#contact"
+                class="btn btn-primary-custom w-100"
+                data-i18n="nav_cta"
+                >Let's Connect</a
+              >
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section id="home" class="hero-section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <!-- Left Column -->
+            <div class="col-lg-7 reveal">
+              <div class="availability-pill mb-4">
+                <span class="pulse-dot"></span>
+                <span class="label-caps" data-i18n="hero_pill"
+                  >Open to Professional Opportunities</span
+                >
+              </div>
+
+              <h1 class="display-hero mb-3">
+                <span data-i18n="hero_greeting">Hello, I'm</span>
+                <span class="text-accent" data-i18n="hero_name">Qamar Gazi</span
+                >.
+              </h1>
+
+              <p class="hero-tagline mb-4">
+                <span data-i18n="hero_tag1">Computer Engineering Graduate</span>
+                <span class="divider">|</span>
+                <span data-i18n="hero_tag2">Creative Thinker</span>
+                <span class="divider">|</span>
+                <span data-i18n="hero_tag3"
+                  >Multidisciplinary Professional</span
+                >
+              </p>
+
+              <p
+                class="body-lg text-muted-custom mb-5 hero-desc"
+                data-i18n="hero_desc"
+              >
+                A motivated and adaptable professional with a background in
+                Computer Engineering and practical experience in education,
+                supervision, accounting, and customer service. Passionate about
+                technology, creative design, and continuous professional
+                development.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3">
+                <a
+                  href="#about"
+                  class="btn btn-primary-custom btn-lg-custom d-inline-flex align-items-center gap-2"
+                >
+                  <span data-i18n="hero_btn_explore">Explore My Portfolio</span>
+                  <span class="material-symbols-outlined fs-6"
+                    >arrow_downward</span
+                  >
+                </a>
+                <a
+                  href="#contact"
+                  class="btn btn-surface-custom btn-lg-custom d-inline-flex align-items-center gap-2"
+                >
+                  <span data-i18n="hero_btn_contact">Get In Touch</span>
+                  <span class="material-symbols-outlined fs-6 flip-rtl"
+                    >east</span
+                  >
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Visual Card & Floating Badges -->
+            <div class="col-lg-5 d-flex justify-content-center reveal delay-1">
+              <div class="hero-visual-wrapper position-relative w-100">
+                <div class="ambient-glow"></div>
+
+                <div class="editorial-card">
+                  <div class="dot-grid-overlay"></div>
+
+                  <div
+                    class="d-flex align-items-center justify-content-between position-relative z-1 text-white-50"
+                  >
+                    <span class="label-caps text-white-50"
+                      >SPEC 2025 // ENG_PROFILE</span
+                    >
+                    <span class="material-symbols-outlined fs-6">hub</span>
+                  </div>
+
+                  <div class="my-auto py-4 text-center position-relative z-1">
+                    <img
+                      src="https://lh3.googleusercontent.com/aida/ALJJyrC9lQa24T9V0KxFbP730YG3hkUPyZZ8Fpfr6AVbCMMupPGz28lE7ISdC-MAAvjRJ2ehyvIVQ-k0Wus5QOYa4YgIE64_6vhCm4_m-lHpXEWAeAw_XbgS9OAtzY5T1D1_rz9UbZ3RKt4K7DkdnXI_FSxNpIxJOscm_qh3IAlirIFV_W4OLcJBXmVrxrn8AQvxqT998Cj810Nij8F_5EGFFzijRQLGYgt4beYEiJHFvbM"
+                      alt="Qamar Gazi Academic & Computer Engineering Insignia"
+                      class="insignia-img img-fluid"
+                    />
+                  </div>
+
+                  <div
+                    class="editorial-footer position-relative z-1 d-flex align-items-center justify-content-between"
+                  >
+                    <div class="d-flex align-items-center gap-2">
+                      <span class="status-dot-light"></span>
+                      <span
+                        class="small text-white fw-medium"
+                        data-i18n="hero_card_footer"
+                        >Qamar Gazi • University of Aleppo</span
+                      >
+                    </div>
+                    <span class="label-caps text-secondary-light">CE_2025</span>
+                  </div>
+                </div>
+
+                <!-- Floating Skill Badges -->
+                <div class="floating-badge badge-1 d-none d-md-flex">
+                  <span class="material-symbols-outlined">memory</span>
+                  <span data-i18n="badge_ce">Computer Engineering</span>
+                </div>
+                <div class="floating-badge badge-2 d-none d-md-flex">
+                  <span class="material-symbols-outlined">code</span>
+                  <span data-i18n="badge_fe">Front-End Development</span>
+                </div>
+                <div class="floating-badge badge-3 d-none d-md-flex">
+                  <span class="material-symbols-outlined">palette</span>
+                  <span data-i18n="badge_gd">Graphic Design</span>
+                </div>
+                <div class="floating-badge badge-4 d-none d-md-flex">
+                  <span class="material-symbols-outlined">forum</span>
+                  <span data-i18n="badge_comm">Communication</span>
+                </div>
+                <div class="floating-badge badge-5 d-none d-md-flex">
+                  <span class="material-symbols-outlined">lightbulb</span>
+                  <span data-i18n="badge_ps">Problem Solving</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT ME SECTION -->
+      <section id="about" class="section-padding bg-surface-alt">
+        <div class="container">
+          <div class="section-header mb-5 reveal">
+            <span class="section-kicker" data-i18n="about_kicker"
+              >01 / PHILOSOPHY & BACKGROUND</span
+            >
+            <h2 class="section-title" data-i18n="about_title">
+              More Than a Degree, A Mindset of Growth.
+            </h2>
+          </div>
+
+          <div class="row g-5 mb-5 align-items-start">
+            <div class="col-lg-7 reveal">
+              <div class="about-narrative">
+                <p class="fw-medium text-primary-dark" data-i18n="about_p1">
+                  I'm Qamar Gazi, a Computer Engineering graduate from the
+                  University of Aleppo, class of 2025.
+                </p>
+                <p data-i18n="about_p2">
+                  My journey has allowed me to develop a combination of
+                  technical knowledge and practical workplace experience.
+                  Through working in education, supervision, accounting, and
+                  customer service, I have strengthened my communication,
+                  organizational, leadership, and problem-solving abilities.
+                </p>
+                <p data-i18n="about_p3">
+                  Alongside my professional experience, I continue to develop my
+                  technical and creative skills in Front-End Development,
+                  Graphic Design, and digital tools.
+                </p>
+                <blockquote
+                  class="philosophy-quote my-4"
+                  data-i18n="about_quote"
+                >
+                  “I believe that combining technical thinking with creativity
+                  and effective communication creates real professional value.”
+                </blockquote>
+                <p class="mb-0" data-i18n="about_p4">
+                  I am always eager to learn, take on new challenges, and
+                  contribute positively to a dynamic working environment.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-5 d-flex flex-column gap-4 reveal delay-1">
+              <div class="custom-card p-4">
+                <div class="d-flex align-items-center gap-3 mb-4">
+                  <div class="icon-box-lg bg-secondary-soft text-primary-dark">
+                    <span class="material-symbols-outlined fs-3">school</span>
+                  </div>
+                  <div>
+                    <h4 class="card-heading mb-1" data-i18n="uni_name">
+                      University of Aleppo
+                    </h4>
+                    <p class="small text-muted-custom mb-0" data-i18n="uni_sub">
+                      Class of 2025 • Computer Engineering
+                    </p>
+                  </div>
+                </div>
+                <div class="border-top pt-3 d-flex flex-column gap-2 small">
+                  <div class="d-flex justify-content-between gap-2">
+                    <span class="text-muted-custom" data-i18n="uni_faculty_lbl"
+                      >Faculty</span
+                    >
+                    <span
+                      class="fw-medium text-primary-dark text-end"
+                      data-i18n="uni_faculty_val"
+                      >Faculty of Electrical & Electronic Eng.</span
+                    >
+                  </div>
+                  <div class="d-flex justify-content-between gap-2">
+                    <span class="text-muted-custom" data-i18n="uni_spec_lbl"
+                      >Specialization</span
+                    >
+                    <span
+                      class="fw-medium text-primary-dark text-end"
+                      data-i18n="uni_spec_val"
+                      >Computer Engineering Dept.</span
+                    >
+                  </div>
+                  <div class="d-flex justify-content-between gap-2">
+                    <span class="text-muted-custom" data-i18n="uni_focus_lbl"
+                      >Focus Core</span
+                    >
+                    <span
+                      class="fw-medium text-primary-dark text-end"
+                      data-i18n="uni_focus_val"
+                      >Software Logic & Multidisciplinary Craft</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div class="thesis-card d-flex align-items-center gap-4">
+                <span
+                  class="material-symbols-outlined fs-1 text-secondary-light"
+                  >psychology</span
+                >
+                <div>
+                  <p
+                    class="label-caps text-secondary-light mb-1"
+                    data-i18n="thesis_lbl"
+                  >
+                    Foundational Thesis
+                  </p>
+                  <p class="mb-0 fw-medium text-white" data-i18n="thesis_val">
+                    Analytical precision engineered with human empathy.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Highlight Cards -->
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3 reveal">
+              <div
+                class="custom-card highlight-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="label-caps text-accent fw-bold">01</span>
+                    <span
+                      class="material-symbols-outlined text-accent card-icon"
+                      >terminal</span
+                    >
+                  </div>
+                  <h3 class="card-heading mb-2" data-i18n="hl1_title">
+                    Technical Background
+                  </h3>
+                  <p class="small text-muted-custom mb-0" data-i18n="hl1_desc">
+                    Computer engineering fundamentals, analytical logic,
+                    software algorithms, and CAD architecture.
+                  </p>
+                </div>
+                <div class="card-footer-tag mt-4 pt-3 border-top">
+                  <span data-i18n="hl1_tag">Rigorous Base</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 reveal delay-1">
+              <div
+                class="custom-card highlight-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="label-caps text-accent fw-bold">02</span>
+                    <span
+                      class="material-symbols-outlined text-accent card-icon"
+                      >cases</span
+                    >
+                  </div>
+                  <h3 class="card-heading mb-2" data-i18n="hl2_title">
+                    Practical Experience
+                  </h3>
+                  <p class="small text-muted-custom mb-0" data-i18n="hl2_desc">
+                    Classroom instruction, institutional supervision, precision
+                    accounting, and active customer liaison.
+                  </p>
+                </div>
+                <div class="card-footer-tag mt-4 pt-3 border-top">
+                  <span data-i18n="hl2_tag">Real-World Tested</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 reveal delay-2">
+              <div
+                class="custom-card highlight-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="label-caps text-accent fw-bold">03</span>
+                    <span
+                      class="material-symbols-outlined text-accent card-icon"
+                      >design_services</span
+                    >
+                  </div>
+                  <h3 class="card-heading mb-2" data-i18n="hl3_title">
+                    Creative Development
+                  </h3>
+                  <p class="small text-muted-custom mb-0" data-i18n="hl3_desc">
+                    Modern graphic composition, visual communication, digital UI
+                    design in Canva, and responsive web aesthetics.
+                  </p>
+                </div>
+                <div class="card-footer-tag mt-4 pt-3 border-top">
+                  <span data-i18n="hl3_tag">Aesthetic Sense</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 reveal delay-3">
+              <div
+                class="custom-card highlight-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="label-caps text-accent fw-bold">04</span>
+                    <span
+                      class="material-symbols-outlined text-accent card-icon"
+                      >trending_up</span
+                    >
+                  </div>
+                  <h3 class="card-heading mb-2" data-i18n="hl4_title">
+                    Continuous Learning
+                  </h3>
+                  <p class="small text-muted-custom mb-0" data-i18n="hl4_desc">
+                    Proactive capability acquisition, professional training
+                    camps, and boundless technological curiosity.
+                  </p>
+                </div>
+                <div class="card-footer-tag mt-4 pt-3 border-top">
+                  <span data-i18n="hl4_tag">Adaptive Drive</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="section-padding">
+        <div class="container">
+          <div
+            class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-4 mb-5 reveal"
+          >
+            <div>
+              <span class="section-kicker" data-i18n="skills_kicker"
+                >02 / CORE CAPABILITIES</span
+              >
+              <h2 class="section-title mb-2" data-i18n="skills_title">
+                Organized Capabilities, Proven Foundations
+              </h2>
+              <p
+                class="text-muted-custom mb-0 max-w-2xl"
+                data-i18n="skills_desc"
+              >
+                A structured inventory of technical proficiencies, visual design
+                tools, and interpersonal attributes honed through engineering
+                coursework and workplace practice.
+              </p>
+            </div>
+
+            <div class="skills-filter-group d-flex flex-wrap gap-2">
+              <button
+                class="btn filter-btn active"
+                data-filter="all"
+                type="button"
+                data-i18n="filter_all"
+              >
+                All
+              </button>
+              <button
+                class="btn filter-btn"
+                data-filter="technical"
+                type="button"
+                data-i18n="filter_tech"
+              >
+                Technical
+              </button>
+              <button
+                class="btn filter-btn"
+                data-filter="creative"
+                type="button"
+                data-i18n="filter_creative"
+              >
+                Creative
+              </button>
+              <button
+                class="btn filter-btn"
+                data-filter="interpersonal"
+                type="button"
+                data-i18n="filter_soft"
+              >
+                Interpersonal
+              </button>
+            </div>
+          </div>
+
+          <!-- Group A -->
+          <div class="skill-group mb-5" data-category="technical">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="icon-box-sm">
+                <span class="material-symbols-outlined fs-6">terminal</span>
+              </div>
+              <h3 class="group-heading mb-0" data-i18n="skill_group_a">
+                Group A: Technical Skills
+              </h3>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-3">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <span class="material-symbols-outlined text-accent"
+                      >description</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_office_t">
+                      Microsoft Office
+                    </h4>
+                  </div>
+                  <p
+                    class="small text-muted-custom mb-0"
+                    data-i18n="sk_office_d"
+                  >
+                    Familiarity with Microsoft Office applications, document
+                    preparation and organization, administrative and
+                    productivity tasks.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <span class="material-symbols-outlined text-accent"
+                      >code</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_cpp_t">
+                      C++ Programming
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_cpp_d">
+                    Entry-level programming knowledge, fundamental logical and
+                    analytical thinking.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <span class="material-symbols-outlined text-accent"
+                      >web</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_fe_t">
+                      Front-End Development
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_fe_d">
+                    Completed Front-End training course, technical development
+                    and continuous learning.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <span class="material-symbols-outlined text-accent"
+                      >view_in_ar</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_sw_t">
+                      SolidWorks
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_sw_d">
+                    Completed SolidWorks training course, exposure to 3D design
+                    tools.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Group B -->
+          <div class="skill-group mb-5" data-category="creative">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="icon-box-sm">
+                <span class="material-symbols-outlined fs-6">brush</span>
+              </div>
+              <h3 class="group-heading mb-0" data-i18n="skill_group_b">
+                Group B: Creative Skills
+              </h3>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div
+                  class="custom-card h-100 d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3"
+                >
+                  <div
+                    class="icon-box-lg bg-surface-soft text-accent flex-shrink-0"
+                  >
+                    <span class="material-symbols-outlined fs-4">auto_fix</span>
+                  </div>
+                  <div>
+                    <h4 class="card-heading mb-1" data-i18n="sk_gd_t">
+                      Graphic Design
+                    </h4>
+                    <p class="small text-muted-custom mb-0" data-i18n="sk_gd_d">
+                      Developing graphic design skills, Canva-based design
+                      training, interest in combining technology and creativity.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div
+                  class="custom-card h-100 d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3"
+                >
+                  <div
+                    class="icon-box-lg bg-surface-soft text-accent flex-shrink-0"
+                  >
+                    <span class="material-symbols-outlined fs-4">draw</span>
+                  </div>
+                  <div>
+                    <h4 class="card-heading mb-1" data-i18n="sk_dt_t">
+                      Digital Design Tools
+                    </h4>
+                    <p class="small text-muted-custom mb-0" data-i18n="sk_dt_d">
+                      Canva Designer practical training, visual communication
+                      and design fundamentals.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Group C -->
+          <div class="skill-group" data-category="interpersonal">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="icon-box-sm">
+                <span class="material-symbols-outlined fs-6">diversity_3</span>
+              </div>
+              <h3 class="group-heading mb-0" data-i18n="skill_group_c">
+                Group C: Professional & Interpersonal Skills
+              </h3>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >record_voice_over</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c1_t">
+                      Communication & Interpersonal
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c1_d">
+                    Active listening, articulate expression, and compassionate
+                    dialogue across stakeholders.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >supervisor_account</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c2_t">
+                      Leadership & Supervision
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c2_d">
+                    Guidance of small teams, classroom direction, and
+                    maintaining order with integrity.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >schedule</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c3_t">
+                      Time Management
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c3_d">
+                    Prioritizing concurrent commitments across rigorous studies
+                    and operational duties.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >groups</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c4_t">
+                      Teamwork & Collaboration
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c4_d">
+                    Cross-functional synergy, mutual respect, and collaborative
+                    goal accomplishment.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >psychology_alt</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c5_t">
+                      Problem-Solving
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c5_d">
+                    Deconstructing friction points into manageable steps with
+                    pragmatic execution.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >insights</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c6_t">
+                      Critical Thinking
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c6_d">
+                    Objective evaluation of technical logic, administrative
+                    requirements, and outcomes.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >sync_alt</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c7_t">
+                      Adaptability
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c7_d">
+                    Fast learning curves, comfortable transitions across
+                    educational, clinical, and corporate contexts.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >center_focus_strong</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c8_t">
+                      Attention to Detail
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c8_d">
+                    Meticulous verification in accounting ledgers, technical
+                    schemas, and communications.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="custom-card h-100">
+                  <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="material-symbols-outlined text-accent"
+                      >assignment_turned_in</span
+                    >
+                    <h4 class="card-heading mb-0" data-i18n="sk_c9_t">
+                      Project Management
+                    </h4>
+                  </div>
+                  <p class="small text-muted-custom mb-0" data-i18n="sk_c9_d">
+                    End-to-end task coordination, progress tracking, and
+                    delivering reliable milestones.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE SECTION -->
+      <section id="experience" class="section-padding bg-surface-alt">
+        <div class="container">
+          <div class="section-header mb-5 reveal">
+            <span class="section-kicker" data-i18n="exp_kicker"
+              >03 / CAREER JOURNEY</span
+            >
+            <h2 class="section-title mb-2" data-i18n="exp_title">
+              Diverse Workplace Experience
+            </h2>
+            <p class="text-muted-custom max-w-2xl mb-0" data-i18n="exp_desc">
+              Applied workplace performance across education, leadership,
+              financial administration, and customer operations.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 reveal">
+              <div
+                class="custom-card exp-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="label-caps text-accent fw-semibold"
+                      >2022 – 2026</span
+                    >
+                    <span class="category-badge" data-i18n="exp1_cat"
+                      >Teaching</span
+                    >
+                  </div>
+                  <h3 class="group-heading mb-1" data-i18n="exp1_role">
+                    Teacher
+                  </h3>
+                  <p
+                    class="small fw-medium text-muted-custom mb-3"
+                    data-i18n="exp1_org"
+                  >
+                    Educational institutions
+                  </p>
+                  <p class="text-muted-custom mb-4" data-i18n="exp1_desc">
+                    Taught elementary and middle school students, developing
+                    strong communication, explanation, organization, and
+                    classroom management abilities.
+                  </p>
+                </div>
+                <div class="d-flex flex-wrap gap-2 pt-3 border-top">
+                  <span class="skill-pill" data-i18n="tag_comm"
+                    >Communication</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_teach"
+                    >Teaching & Explanation</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_time"
+                    >Time Management</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_resp"
+                    >Responsibility</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 reveal delay-1">
+              <div
+                class="custom-card exp-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="label-caps text-accent fw-semibold">2026</span>
+                    <span class="category-badge" data-i18n="exp2_cat"
+                      >Supervision</span
+                    >
+                  </div>
+                  <h3 class="group-heading mb-1" data-i18n="exp2_role">
+                    Supervisor
+                  </h3>
+                  <p
+                    class="small fw-medium text-muted-custom mb-3"
+                    data-i18n="exp2_org"
+                  >
+                    Rawdat Taiba Kindergarten
+                  </p>
+                  <p class="text-muted-custom mb-4" data-i18n="exp2_desc">
+                    Worked as a supervisor, supporting daily educational
+                    activities and helping maintain an organized and supportive
+                    environment.
+                  </p>
+                </div>
+                <div class="d-flex flex-wrap gap-2 pt-3 border-top">
+                  <span class="skill-pill" data-i18n="tag_sup"
+                    >Supervision</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_org"
+                    >Organization</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_lead"
+                    >Leadership</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_resp"
+                    >Responsibility</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 reveal">
+              <div
+                class="custom-card exp-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="label-caps text-accent fw-semibold">2023</span>
+                    <span class="category-badge" data-i18n="exp3_cat"
+                      >Finance & Admin</span
+                    >
+                  </div>
+                  <h3 class="group-heading mb-1" data-i18n="exp3_role">
+                    Accountant
+                  </h3>
+                  <p
+                    class="small fw-medium text-muted-custom mb-3"
+                    data-i18n="exp3_org"
+                  >
+                    Smart Laser Center
+                  </p>
+                  <p class="text-muted-custom mb-4" data-i18n="exp3_desc">
+                    Worked in an accounting role, gaining practical exposure to
+                    financial organization, accuracy, and administrative
+                    responsibilities.
+                  </p>
+                </div>
+                <div class="d-flex flex-wrap gap-2 pt-3 border-top">
+                  <span class="skill-pill" data-i18n="tag_acc">Accuracy</span>
+                  <span class="skill-pill" data-i18n="tag_org"
+                    >Organization</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_det"
+                    >Attention to Detail</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_adm"
+                    >Administrative Skills</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 reveal delay-1">
+              <div
+                class="custom-card exp-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="label-caps text-accent fw-semibold">2026</span>
+                    <span class="category-badge" data-i18n="exp4_cat"
+                      >Client Operations</span
+                    >
+                  </div>
+                  <h3 class="group-heading mb-1" data-i18n="exp4_role">
+                    Call Center Agent
+                  </h3>
+                  <p
+                    class="small fw-medium text-muted-custom mb-3"
+                    data-i18n="exp4_org"
+                  >
+                    Eilam Hair Transplant Center
+                  </p>
+                  <p class="text-muted-custom mb-4" data-i18n="exp4_desc">
+                    Worked as a call center agent, communicating with customers,
+                    responding to inquiries, and supporting customer service
+                    operations.
+                  </p>
+                </div>
+                <div class="d-flex flex-wrap gap-2 pt-3 border-top">
+                  <span class="skill-pill" data-i18n="tag_ccomm"
+                    >Customer Communication</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_list"
+                    >Active Listening</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_prof"
+                    >Professional Interaction</span
+                  >
+                  <span class="skill-pill" data-i18n="tag_ps"
+                    >Problem-Solving</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION SECTION -->
+      <section id="education" class="section-padding">
+        <div class="container">
+          <div class="section-header mb-5 reveal">
+            <span class="section-kicker" data-i18n="edu_kicker"
+              >04 / ACADEMIC FOUNDATION</span
+            >
+            <h2 class="section-title mb-0" data-i18n="uni_name">
+              University of Aleppo
+            </h2>
+          </div>
+
+          <div class="education-feature-card reveal">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-8">
+                <div
+                  class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-4"
+                >
+                  <div class="edu-icon-box flex-shrink-0">
+                    <span class="material-symbols-outlined fs-1">school</span>
+                  </div>
+                  <div>
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                      <span
+                        class="label-caps text-accent fw-bold"
+                        data-i18n="edu_grad"
+                        >Graduated Class of 2025</span
+                      >
+                      <span class="dot-sep"></span>
+                      <span
+                        class="label-caps text-muted-custom"
+                        data-i18n="edu_country"
+                        >Syrian Arab Republic</span
+                      >
+                    </div>
+                    <h3 class="section-title fs-2 mb-2" data-i18n="edu_deg">
+                      Bachelor's Degree in Electrical and Electronic Engineering
+                    </h3>
+                    <p class="fs-5 text-accent mb-1" data-i18n="edu_subdeg">
+                      (Bachelor of Computer Engineering)
+                    </p>
+                    <p class="text-muted-custom mb-0" data-i18n="edu_dept">
+                      Department: Electrical and Electronics Engineering • 2024
+                      – 2025
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="credentials-box">
+                  <span
+                    class="label-caps text-muted-custom d-block mb-3"
+                    data-i18n="edu_cred_lbl"
+                    >Accredited Credentials</span
+                  >
+                  <ul
+                    class="list-unstyled mb-0 d-flex flex-column gap-2 small fw-medium text-primary-dark"
+                  >
+                    <li class="d-flex align-items-center gap-2">
+                      <span class="material-symbols-outlined text-accent fs-6"
+                        >check_circle</span
+                      >
+                      <span data-i18n="edu_c1">Accredited Curriculum</span>
+                    </li>
+                    <li class="d-flex align-items-center gap-2">
+                      <span class="material-symbols-outlined text-accent fs-6"
+                        >check_circle</span
+                      >
+                      <span data-i18n="edu_c2">Algorithmic Logic</span>
+                    </li>
+                    <li class="d-flex align-items-center gap-2">
+                      <span class="material-symbols-outlined text-accent fs-6"
+                        >check_circle</span
+                      >
+                      <span data-i18n="edu_c3">Engineering Discipline</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAINING SECTION -->
+      <section id="training" class="section-padding bg-surface-alt">
+        <div class="container">
+          <div class="section-header mb-5 reveal">
+            <span class="section-kicker" data-i18n="tr_kicker"
+              >05 / PROFESSIONAL DEVELOPMENT</span
+            >
+            <h2 class="section-title mb-2" data-i18n="tr_title">
+              Continuous Learning & Credentials
+            </h2>
+            <p class="text-muted-custom max-w-2xl mb-0" data-i18n="tr_desc">
+              Targeted workshops and intensive courses undertaken to expand
+              specialized programming, 3D modeling, and marketing capabilities.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4 reveal">
+              <div
+                class="custom-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="year-badge">2026</span>
+                    <span class="material-symbols-outlined text-accent"
+                      >campaign</span
+                    >
+                  </div>
+                  <h4 class="card-heading mb-1" data-i18n="tr1_t">
+                    E-Marketing Camp
+                  </h4>
+                  <p class="small text-muted-custom mb-0" data-i18n="tr1_org">
+                    Dollani Association
+                  </p>
+                </div>
+                <div class="cert-footer mt-4 pt-3 border-top">
+                  <span data-i18n="tr1_tag">Specialized Camp</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal delay-1">
+              <div
+                class="custom-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="year-badge">2026</span>
+                    <span class="material-symbols-outlined text-accent"
+                      >code_blocks</span
+                    >
+                  </div>
+                  <h4 class="card-heading mb-1" data-i18n="tr2_t">
+                    Front-End Course
+                  </h4>
+                  <p class="small text-muted-custom mb-0" data-i18n="tr2_org">
+                    Namaa Association
+                  </p>
+                </div>
+                <div class="cert-footer mt-4 pt-3 border-top">
+                  <span data-i18n="tr2_tag">Technical Program</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal delay-2">
+              <div
+                class="custom-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="year-badge">2026</span>
+                    <span class="material-symbols-outlined text-accent"
+                      >view_in_ar</span
+                    >
+                  </div>
+                  <h4 class="card-heading mb-1" data-i18n="tr3_t">
+                    SolidWorks Course
+                  </h4>
+                  <p class="small text-muted-custom mb-0" data-i18n="tr3_org">
+                    Namaa Association
+                  </p>
+                </div>
+                <div class="cert-footer mt-4 pt-3 border-top">
+                  <span data-i18n="tr3_tag">3D CAD Modeling</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+              <div
+                class="custom-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="year-badge">2024 – 2025</span>
+                    <span class="material-symbols-outlined text-accent"
+                      >brush</span
+                    >
+                  </div>
+                  <h4 class="card-heading mb-1" data-i18n="tr4_t">
+                    Canva Designer
+                  </h4>
+                  <p class="small text-muted-custom mb-0" data-i18n="tr4_org">
+                    Practical Training Course
+                  </p>
+                </div>
+                <div class="cert-footer mt-4 pt-3 border-top">
+                  <span data-i18n="tr4_tag">Visual Communication</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal delay-1">
+              <div
+                class="custom-card h-100 d-flex flex-column justify-content-between"
+              >
+                <div>
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <span class="year-badge">2021 – 2022</span>
+                    <span class="material-symbols-outlined text-accent"
+                      >terminal</span
+                    >
+                  </div>
+                  <h4 class="card-heading mb-1" data-i18n="tr5_t">
+                    C++ Developer
+                  </h4>
+                  <p class="small text-muted-custom mb-0" data-i18n="tr5_org">
+                    Practical Training Course
+                  </p>
+                </div>
+                <div class="cert-footer mt-4 pt-3 border-top">
+                  <span data-i18n="tr5_tag">Software Logic Foundation</span>
+                  <span class="material-symbols-outlined fs-6">verified</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LANGUAGES SECTION -->
+      <section id="languages" class="py-5 my-3">
+        <div class="container">
+          <div class="d-flex align-items-center gap-2 mb-4 reveal">
+            <span class="material-symbols-outlined text-accent fs-3"
+              >translate</span
+            >
+            <h3 class="group-heading mb-0" data-i18n="lang_title">
+              Linguistic Proficiency
+            </h3>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4 reveal">
+              <div
+                class="custom-card d-flex align-items-center justify-content-between"
+              >
+                <div>
+                  <h4 class="card-heading mb-1" data-i18n="lang_ar">Arabic</h4>
+                  <p
+                    class="small text-muted-custom mb-0"
+                    data-i18n="lang_ar_desc"
+                  >
+                    Native Speaker
+                  </p>
+                </div>
+                <span class="lang-badge-primary" data-i18n="lang_ar_lvl"
+                  >Native</span
+                >
+              </div>
+            </div>
+            <div class="col-md-4 reveal delay-1">
+              <div
+                class="custom-card d-flex align-items-center justify-content-between"
+              >
+                <div>
+                  <h4 class="card-heading mb-1" data-i18n="lang_en">English</h4>
+                  <p
+                    class="small text-muted-custom mb-0"
+                    data-i18n="lang_en_desc"
+                  >
+                    Pre-Intermediate to Intermediate
+                  </p>
+                </div>
+                <span class="lang-badge-muted" data-i18n="lang_en_lvl"
+                  >B1 Focus</span
+                >
+              </div>
+            </div>
+            <div class="col-md-4 reveal delay-2">
+              <div
+                class="custom-card d-flex align-items-center justify-content-between"
+              >
+                <div>
+                  <h4 class="card-heading mb-1" data-i18n="lang_fr">French</h4>
+                  <p
+                    class="small text-muted-custom mb-0"
+                    data-i18n="lang_fr_desc"
+                  >
+                    Elementary Knowledge
+                  </p>
+                </div>
+                <span class="lang-badge-muted" data-i18n="lang_fr_lvl"
+                  >A1 Level</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERSONAL BRAND BANNER -->
+      <section class="brand-banner position-relative overflow-hidden">
+        <div class="dot-grid-overlay"></div>
+        <div class="container text-center position-relative z-1 reveal">
+          <span class="material-symbols-outlined text-secondary-light fs-1 mb-3"
+            >format_quote</span
+          >
+          <h3 class="banner-quote mb-4" data-i18n="banner_quote">
+            “Every experience is an opportunity to learn, grow, and create
+            value.”
+          </h3>
+          <p class="banner-subtext mx-auto mb-0" data-i18n="banner_sub">
+            I believe professional growth comes from curiosity, adaptability,
+            and the willingness to turn knowledge into practical skills.
+          </p>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section-padding">
+        <div class="container">
+          <div class="section-header mb-5 reveal">
+            <span class="section-kicker" data-i18n="contact_kicker"
+              >06 / GET IN TOUCH</span
+            >
+            <h2 class="section-title mb-2" data-i18n="contact_title">
+              Have an Opportunity in Mind?
+            </h2>
+            <p
+              class="text-muted-custom max-w-2xl mb-0"
+              data-i18n="contact_desc"
+            >
+              I'm always interested in connecting with professionals, exploring
+              new opportunities, and contributing to meaningful projects.
+            </p>
+          </div>
+
+          <div class="row g-5">
+            <div class="col-lg-5 d-flex flex-column gap-4 reveal">
+              <!-- Email -->
+              <div class="custom-card">
+                <div class="d-flex align-items-start gap-3 mb-3">
+                  <div
+                    class="icon-box-lg bg-surface-soft text-accent flex-shrink-0"
+                  >
+                    <span class="material-symbols-outlined fs-4">mail</span>
+                  </div>
+                  <div class="overflow-hidden">
+                    <span
+                      class="label-caps text-muted-custom d-block mb-1"
+                      data-i18n="contact_email_lbl"
+                      >Direct Inquiries</span
+                    >
+                    <p
+                      class="fw-semibold text-primary-dark mb-0 text-truncate"
+                      id="email-address-text"
+                      dir="ltr"
+                    >
+                      qamar.gazi.02@gmail.com
+                    </p>
+                  </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2 pt-2">
+                  <a
+                    href="mailto:qamar.gazi.02@gmail.com"
+                    class="btn btn-primary-custom btn-sm px-3 py-2 d-inline-flex align-items-center gap-2"
+                  >
+                    <span data-i18n="btn_email_me">Email Me</span>
+                    <span class="material-symbols-outlined fs-6 flip-rtl"
+                      >send</span
+                    >
+                  </a>
+                  <button
+                    type="button"
+                    id="copy-email-btn"
+                    class="btn btn-surface-custom btn-sm px-3 py-2 d-inline-flex align-items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined fs-6"
+                      >content_copy</span
+                    >
+                    <span class="btn-label" data-i18n="btn_copy_email"
+                      >Copy Email</span
+                    >
+                  </button>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="custom-card">
+                <div class="d-flex align-items-start gap-3 mb-3">
+                  <div
+                    class="icon-box-lg bg-surface-soft text-accent flex-shrink-0"
+                  >
+                    <span class="material-symbols-outlined fs-4">call</span>
+                  </div>
+                  <div>
+                    <span
+                      class="label-caps text-muted-custom d-block mb-1"
+                      data-i18n="contact_phone_lbl"
+                      >Mobile Contact</span
+                    >
+                    <p class="fw-semibold text-primary-dark mb-0" dir="ltr">
+                      +963 950 571 836
+                    </p>
+                  </div>
+                </div>
+                <div class="pt-2">
+                  <a
+                    href="tel:+963950571836"
+                    class="btn btn-surface-custom btn-sm px-3 py-2 d-inline-flex align-items-center gap-2"
+                  >
+                    <span data-i18n="btn_call_me">Call Me</span>
+                    <span class="material-symbols-outlined fs-6"
+                      >phone_in_talk</span
+                    >
+                  </a>
+                </div>
+              </div>
+
+              <!-- Location & CV -->
+              <div
+                class="custom-card d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-3"
+              >
+                <div class="d-flex align-items-center gap-3">
+                  <div class="icon-box-md bg-surface-soft text-accent">
+                    <span class="material-symbols-outlined fs-5"
+                      >location_on</span
+                    >
+                  </div>
+                  <div>
+                    <span
+                      class="label-caps text-muted-custom d-block"
+                      data-i18n="contact_loc_lbl"
+                      >Location</span
+                    >
+                    <p
+                      class="small fw-semibold text-primary-dark mb-0"
+                      data-i18n="contact_loc_val"
+                    >
+                      Aleppo, Syria
+                    </p>
+                  </div>
+                </div>
+                <a
+                  href="#home"
+                  download="Qamar_Gazi_CV.pdf"
+                  class="btn btn-accent-custom btn-sm px-3 py-2 d-inline-flex align-items-center gap-2"
+                >
+                  <span class="material-symbols-outlined fs-6">download</span>
+                  <span data-i18n="btn_download_cv">Download CV</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-7 reveal delay-1">
+              <div class="custom-card p-4 p-md-5 shadow-sm">
+                <h3 class="card-heading mb-2" data-i18n="form_title">
+                  Send a Direct Message
+                </h3>
+                <p class="small text-muted-custom mb-4" data-i18n="form_sub">
+                  Leave your details and notes below, and I will get back to you
+                  promptly.
+                </p>
+
+                <form id="contact-form" novalidate>
+                  <div class="row g-3 mb-3">
+                    <div class="col-sm-6">
+                      <label
+                        for="name"
+                        class="form-label small fw-medium text-primary-dark"
+                        data-i18n="form_name_lbl"
+                        >Your Name</label
+                      >
+                      <input
+                        type="text"
+                        class="form-control custom-input"
+                        id="name"
+                        data-i18n-placeholder="form_name_ph"
+                        placeholder="e.g. Dr. Rami Al-Ahmad"
+                        required
+                      />
+                      <div class="invalid-feedback" data-i18n="form_name_err">
+                        Please enter your name.
+                      </div>
+                    </div>
+                    <div class="col-sm-6">
+                      <label
+                        for="email"
+                        class="form-label small fw-medium text-primary-dark"
+                        data-i18n="form_email_lbl"
+                        >Your Email</label
+                      >
+                      <input
+                        type="email"
+                        class="form-control custom-input"
+                        id="email"
+                        data-i18n-placeholder="form_email_ph"
+                        placeholder="name@institution.org"
+                        required
+                      />
+                      <div class="invalid-feedback" data-i18n="form_email_err">
+                        Please enter a valid email address.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label
+                      for="subject"
+                      class="form-label small fw-medium text-primary-dark"
+                      data-i18n="form_subj_lbl"
+                      >Subject / Opportunity Scope</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="subject"
+                      data-i18n-placeholder="form_subj_ph"
+                      placeholder="e.g. Collaboration on Front-End Project"
+                      required
+                    />
+                    <div class="invalid-feedback" data-i18n="form_subj_err">
+                      Please enter a subject.
+                    </div>
+                  </div>
+
+                  <div class="mb-4">
+                    <label
+                      for="message"
+                      class="form-label small fw-medium text-primary-dark"
+                      data-i18n="form_msg_lbl"
+                      >Message</label
+                    >
+                    <textarea
+                      class="form-control custom-input"
+                      id="message"
+                      rows="4"
+                      data-i18n-placeholder="form_msg_ph"
+                      placeholder="Tell me about your organization or project..."
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback" data-i18n="form_msg_err">
+                      Please write your message.
+                    </div>
+                  </div>
+
+                  <div
+                    id="form-status"
+                    class="alert alert-success-custom d-none align-items-center gap-2 mb-3"
+                    role="alert"
+                  >
+                    <span class="material-symbols-outlined fs-5"
+                      >check_circle</span
+                    >
+                    <span data-i18n="form_success"
+                      >Thank you! Your message inquiry has been recorded
+                      successfully.</span
+                    >
+                  </div>
+
+                  <button
+                    type="submit"
+                    id="submit-btn"
+                    class="btn btn-primary-custom btn-lg-custom d-inline-flex align-items-center gap-2"
+                  >
+                    <span class="btn-text" data-i18n="form_submit"
+                      >Send Message</span
+                    >
+                    <span
+                      class="material-symbols-outlined fs-6 btn-icon flip-rtl"
+                      >send</span
+                    >
+                    <span
+                      class="spinner-border spinner-border-sm d-none"
+                      role="status"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div
+          class="row align-items-center justify-content-between g-4 pb-4 border-bottom border-warm"
+        >
+          <div class="col-lg-6">
+            <span
+              class="label-caps text-accent d-block mb-2"
+              data-i18n="footer_kicker"
+              >Editorial Rigor & Engineering Poise</span
+            >
+            <p class="footer-quote mb-0" data-i18n="footer_quote">
+              “Designed with purpose. Built on curiosity. Driven by growth.”
+            </p>
+          </div>
+          <div
+            class="col-lg-6 d-flex flex-column flex-sm-row justify-content-lg-end gap-3 gap-sm-4 small text-muted-custom"
+          >
+            <div class="d-flex align-items-center gap-2">
+              <span class="material-symbols-outlined text-accent fs-5"
+                >school</span
+              >
+              <span data-i18n="footer_uni"
+                >University of Aleppo • Computer Engineering</span
+              >
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <span class="material-symbols-outlined text-accent fs-5"
+                >mail</span
+              >
+              <a
+                href="mailto:qamar.gazi.02@gmail.com"
+                class="footer-email"
+                dir="ltr"
+                >qamar.gazi.02@gmail.com</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 pt-4 small text-muted-custom"
+        >
+          <div class="d-flex align-items-center gap-2">
+            <span class="dot-sep"></span>
+            <span data-i18n="footer_copy"
+              >© 2026 Qamar Gazi. All rights reserved.</span
+            >
+          </div>
+          <div class="d-flex flex-wrap gap-4 fw-medium">
+            <a href="#home" class="footer-link" data-i18n="footer_l1"
+              >Overview</a
+            >
+            <a href="#experience" class="footer-link" data-i18n="footer_l2"
+              >Milestones</a
+            >
+            <a href="#education" class="footer-link" data-i18n="footer_l3"
+              >Alma Mater</a
+            >
+            <a href="#contact" class="footer-link" data-i18n="footer_l4"
+              >Inquiries</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top" title="Back to Top">
+      <span class="material-symbols-outlined">arrow_upward</span>
+    </button>
+
+    <!-- jQuery 3.7.1 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Translations Dictionary -->
+    <script src="js/translations.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
